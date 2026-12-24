@@ -25,7 +25,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version-file: package.json
+          node-version: 24
 
       - name: Configure sustainable npm
         uses: lowlydba/sustainable-npm@4cc1da285e5a589a7b3816122f791c21ec6ff3e6 # v4.0.0
@@ -51,4 +51,4 @@ jobs:
           timeout 60 bash -c 'until curl -sf http://localhost:4173/web-tools/ >/dev/null; do sleep 1; done'
 
       - name: Accessibility (WCAG 2.1 AA)
-        uses: lowlysre/pa11y-ci-action@84174759cd514bd3ea3bcaa30dc1798dde81f713 # v1.1.0
+        uses: lowlysre/pa11y-ci-action@0ba782823edbef6de46a06888e9011c3e98b7c57 # v1.2.0
